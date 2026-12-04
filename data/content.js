@@ -384,6 +384,26 @@ window.DATOS_PORTAFOLIO = {
   tituloProyectos: "Proyectos de Desarrollo",
   proyectos: [
     {
+      titulo: "Amida-Sushi",
+      descripcion:
+        "Landing page para restaurante de sushi con información del local, carta y sistema de reservas online. Los clientes pueden elegir fecha, horario y cantidad de personas, visualizar disponibilidad en tiempo real y realizar una reserva con seña. El sistema genera automáticamente los datos de pago y un mensaje de WhatsApp para enviar el comprobante. Incluye panel de administración con login para gestionar reservas, confirmar pagos y consultar disponibilidad.",
+      etiquetas: ["HTML", "CSS", "JavaScript", "Responsive", "Supabase"],
+      enlaces: [
+        {
+          texto: "Ver sitio",
+          enlace: "https://demian-denegri.github.io/Amida-Sushi/",
+          icono: "cohete",
+          esPrincipal: true,
+        },
+        {
+          texto: "Repo",
+          enlace: "https://github.com/Demian-Denegri/Amida-Sushi",
+          icono: "github",
+          esPrincipal: false,
+        },
+      ],
+    },
+    {
       titulo: "Lol Analyzer (Web App)",
       descripcion:
         "Un analizador de perfiles de League of Legends. Este proyecto permite buscar un invocador por Nombre + Tag (Riot ID), obtener su información de perfil, estadísticas en clasificatorias (Solo/Dúo y Flexible) y su historial reciente de partidas, mostrando los datos de una forma más clara.",
